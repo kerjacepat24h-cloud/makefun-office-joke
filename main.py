@@ -11,8 +11,8 @@ from pathlib import Path
 OUTPUT = Path("/output/entry.txt")
 LIMIT = 199
 
-SETUP = "Our new meeting policy cut recurring meetings by 40%"
-TURN = "so now we have a recurring meeting to review the meetings we cut"
+SETUP = "Finance called the layoffs a 'resource realignment'"
+TURN = "then sent the survivors a wellness app and a survey about work-life balance"
 
 
 def build_joke() -> str:
